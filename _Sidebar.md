@@ -2,6 +2,6 @@
 
 * [Deanna Bosschert](https://github.com/Whtneyas/weekly-nerd-2223/wiki/Deanna-Boschert)
 * [Aaron Gustafson](https://github.com/Whtneyas/weekly-nerd-2223/wiki/Killian-Valhof)
-* [Chazz  Mannering](https://github.com/Whtneyas/weekly-nerd-2223/wiki/Killian-Valhof)
+* [Chazz  Mannering](https://github.com/Whtneyas/weekly-nerd-2223/wiki/chazz-mannering)
 * [Cyd Stumpel](https://github.com/Whtneyas/weekly-nerd-2223/wiki/Cyd-stumpel)
 * [Susan Lau](https://github.com/Whtneyas/weekly-nerd-2223/wiki/Susan-Lau)
