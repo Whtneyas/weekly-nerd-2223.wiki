@@ -6,3 +6,4 @@
 * [Cyd Stumpel](https://github.com/Whtneyas/weekly-nerd-2223/wiki/Cyd-stumpel)
 * [Susan Lau](https://github.com/Whtneyas/weekly-nerd-2223/wiki/Susan-Lau)
 * [Niels Leenheer](https://github.com/Whtneyas/weekly-nerd-2223/wiki/Niels-leenheer)
+* [Hidde de Vries](https://github.com/Whtneyas/weekly-nerd-2223/wiki/Hidde-de-Vries)
