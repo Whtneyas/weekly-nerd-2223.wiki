@@ -9,3 +9,4 @@
 * [Hidde de Vries](https://github.com/Whtneyas/weekly-nerd-2223/wiki/Hidde-de-Vries)
 * [Brian Bawuah](https://github.com/Whtneyas/weekly-nerd-2223/wiki/Brian-Bawuah)
 * [Triple](https://github.com/Whtneyas/weekly-nerd-2223/wiki/Triple)
+* [Pre-Css-Day](https://github.com/Whtneyas/weekly-nerd-2223/wiki/Pre-Css-day)
