@@ -1,114 +1,70 @@
-# Modal Mischief & Dialog Dilemas 
+# Modal Mischief & Dialog Dilemmas
 
-## About speaker 
-Frontend developer gewerkt accessibilty 
-freelancer for overheid 
-w3c 
+## About the Speaker
+The speaker is a frontend developer who has worked on accessibility projects and has freelanced for the government. They are familiar with W3C standards.
 
-## Tips 
-- Make a blogpage
+## Tips
+- Create a blog page
 
+In the beginning, content was linear, but now we have overlapping content.
 
-In the beginning, was content linear, 
+## Terminology
 
-Overlapende content 
-Content overlapping eachother 
+### Modal vs Non-modal
 
+- A modal element restricts user interaction with everything else on the page. It should be used sparingly. An example is the Patagonia website.
+- A non-modal element allows interaction with other elements on the page, unlike a modal. Examples include menu buttons and chat widgets.
 
-## Terminlogy 
+### Light vs Explicit Dismiss
+- Light dismiss refers to an element that automatically hides when clicked outside or scrolled.
+- Explicit dismiss requires the user to take an action to close the element.
 
-### Modal vs Non modal 
+### Z-index - Top Layer
 
-A modal element is a drastic measure, as the user cando nothing else. Use it sparingly!
-A model element hat has a modal is the only thing you can interact with. The rest of the page is inert 
-example: The website van patagonia 
+The top layer is a layer above everything else. By using z-index, elements can be stacked on top of each other. The highest number for z-index is usually 9999, but some browsers may allow higher values.
 
-### Non modal 
-You can ingteract with the rest of the page unlike modal. 
-Example menu buttons, chat widgets( not mostly modal)
+### Backdrop
 
+Sometimes elements have a backdrop. Top layer elements have a built-in styleable backdrop.
 
-### Light vs Explicit Dismiss 
-Does the element automatically hide on click outside scroll. 
+### Keyboard Focus Trap
 
-### Z index - top layer
+Sometimes, it is necessary to prevent users from exiting a component using the Tab key. This is usually a temporary restriction.
 
+## Patterns
 
-The top layer is a layer abover everything else. In the top layer 
+A component that contains an action or task to perform.
 
+### Dialog
 
-With z index , you can stack elements on top of each other : Highest number is 9999 but in some browsers they are more.
+- Dialogs present options to the user, such as "Do you want to continue? Yes or No." They can be modal or non-modal.
+- For modal dialogs, the outside content becomes inert, while for non-modal dialogs, it remains interactive.
+- Modal dialogs usually close when the user presses the Escape (Esc) key, while non-modal dialogs may or may not close on Esc.
 
+### Modal Dialogue
 
-### backdrop 
-Sometimes elements have a backdrop . Top layer elements have a built in a styleable 
+- Modal dialogues have a similar structure to dialogs, but the outside content is made inert.
+- Modal dialogues are usually on the top layer and may close on pressing Esc.
 
+### Popover
 
-keyboard focus trap 
+- Popovers add behavior to elements but do not have a built-in role.
+- Examples of popovers include datepickers, tooltips, teaching UI, and action menus.
+- Popovers do not make the outside content inert.
+- Top layer popovers are usually present, while top layer non-modal dialogs are not.
+- Top popovers may close on pressing Esc, while non-modal dialogs usually do not.
 
-Sometimes you want to prevent users from exiting a component with their Tab key. This is always temporary. 
+### Anchor Positioning
 
+Anchor positioning refers to positioning elements relative to an anchor point or element.
 
-##n Patterns 
+### Disclosure Widgets
 
-A component that conatins an action or some task to perform 
+Disclosure widgets are user interface elements used to display additional information or options that are not immediately visible. When clicked or tapped, they expand or reveal more information or options.
 
-### Dialog 
-Do you want to continue yes or no 
-If you want to open 
+Example:
 
-### Modal dialogue
-Outside content is made inert yes for modal no for non modal 
+OPEN UI
+A group that creates HTML elements.
 
-top layer yes for modal no for non modal 
-
-closes on esc yes for modal en maybe for non 
-
-non modal dialog
-
-
-### pop over 
-A set of behaviors that can be added to any element 
-It just adds behavior, it has no built in role 
-
-Datepickers
-tooltips
-Teaching ui 
-Action menus 
-
-
-Popovers 
-Content outside is made insert - no 
-non -modal dialogs -no 
-
-
-top layer popovers - yes 
-top layer non modal dialogs
-
-closes esc 
-yes for top popovers
-no for non modal dialogs
-
-### Anchor positioning 
-
-### Disclosure widgets 
-A disclosure widget is a user interface element used to display additional information or options that are not immediately visible to the user. When the widget is clicked or tapped, it expands or reveals more information or options.
-
-example : 
-
-
-OPEN UI 
-Groepje die html elementen maken. 
-
-Sometimes the browser doesn't have the ui we want. 
-
-How W3 
-
-
-
-
-
-
-
-
-
+Sometimes, browsers do not have the desired UI. This is where W3C standards come into play.
