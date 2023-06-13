@@ -1,123 +1,30 @@
 
 
-# Guest speaker Sofie 
-  Web engineering lead at Monzo 
+## Guest speakers 🗣️ 
+- Sofie 
+- Adam Argyle 
+- Changhanhoa
 
-## Topic : Building ridiculous website 
+## Building Ridiculous Websites with Sofie
 
- Websites  of then were like reflection fo your personality 
-People used to build website for their family. 
-Old website were nightmares when itc omes to accesbility 
-
-## Let's bring back the weird 
-
-### Website build  by Sofie 
-Built a website using 90's styles 
-
-### How did we do it back then 
-
-html tags were in capitals '
-Media queries worked in html and js 
-
-### Text effects : Animated text effects don't belong in de body 
-
-marquee tag : not in use anymore 
-purpose: makes text scroll across the screen 
-blink tag : 
+Sofie, a web engineering lead at Monzo, took us on a nostalgic journey, reminding us of the early days of web design. She emphasized that websites were once a reflection of personal identity, built for families. However, accessibility was often a nightmare back then. Sofie advocated for bringing back the weird by building websites with 90's styles. She shared her experience of using HTML tags in capitals and incorporating media queries in HTML and JavaScript. Sofie also highlighted outdated text effects like the marquee tag for scrolling text and the blink tag for animated blinking.
 
 
-### Wordart 
+## Embracing Unique Colors with Adam Argyle
 
-### Music
-then: 
-now : <audio arial-label = "play music"
-
-Dynamic html DHTML
-She talked about how 
-
-Medai queries in js 
-
-Event listner 
+Adam Argyle, our next guest speaker, enlightened us about the importance of color in web design. As the web engineering lead, Adam emphasized the use of various color spaces, such as RGB, HSL, and LCH (Luminance-Chroma-Hue), which allow for vibrant and consistent color choices. He showcased how color palettes can be created using LCH and hue, providing attendees with a useful resource, Gradient.style, to explore inspiring color schemes for their projects.
 
 
-### Webrings 
-Similar interest 
-list of similar websites
+## Mastering CSS Debugging with Changhaohan
 
-### Guestbook 
+CSS debugging is an essential skill for web developers, and Changhaohan, an expert in DevTools, shared practical insights on this topic. DevTools, as debugging tools, act as a bridge between the browser internals and web applications. Changhaohan highlighted the challenges of CSS debugging, such as the lack of typical programming language features, weak notions of variables, and implicit dependencies. However, he assured us that DevTools can provide immense assistance in overcoming these hurdles.
 
-End word: Go forth and build something weird 
+Changhaohan outlined some of the efforts made to improve CSS debugging. These included CSS authoring lints to identify implicit dependencies, CSS specificity hints to determine rule order, and enhanced color tooling for debugging color transformation. He also discussed animation timing function tooling, container queries tooling, and scroll-driven animations tooling, which all contribute to a smoother debugging experience.
 
 
 
-# Keep Css Wierd
-## Guest speaker: Adam Argyle 
-
-##  Colors 
-* rgb 
-* hls;: Every color space has a shape .Made to be mathematically quick. In human eyes tehy are tiny 
 
 
-*lCH: Lchanel 
-Color pallttes you need to have a reliable chanel 
-Consistent lightness
-
-## Color pallette 
-
-oklch(99% .05
-
-He demonstrated how you can make a color scheme using olch with hue. 
-
-Website : Gradient.style
-
-
-# Debugging Css with Dev tools : Changhaohan 
-
-## What's devtools'
-* Debugging tools that 
-* sit between the browser internals and your web app
-* help you debug html/css
-* Help you debug Js execution 
-* Help you to debug network 
-* help you to debug all kinds of other things
-
-
-### Our focus for the past 3 yrs 
-
-Reliable adequate tooling to debug UI related issues 
-Ensure developer scan debug inportant and complex feature as easy as debugging with with and height 
-Tooling should have good Ux as well 
-
-### Why Css debugging is important 
-* Everyone wants their page to look a certain way 
-* Sleek, beautifully, easty to follow 
-
-### Why css debuggign is hard 
-* Css isn't your typical programming language 
-* No veryb weeak notion or variale s
-* No calss no inheritance nof ucntions
-*  Many properties with shjorthands and implicit dependencies 
-* Specify is hard to follow 
-
-
-### How can Devtools help? 
-
-**Css authoring lints **
-* Help identify implicit dependencies 
-
-**Css specificity hints **
-* Determine de order of the applied Css rules 
-* Basically id > class 
-
-
-### Some of our efforts 
-* Color tooling 
-Debugging color tools : color transformation between diffrent color spaces 
-
-* Animation timing function tooling 
-
-* Container queries tooling 
-* Scroll driven animations tooling 
 
 
 
