@@ -2,7 +2,7 @@
 
 **Title: Dive into the Exciting World of Immersive Web Environments: Insights from Speaker Brian Bawuah**
 
-## **About speaker **
+## **About speaker**
 
 Besides being a fan of Legos, plants, games, and football, Brian has been working at Rockstars IT since April 2023. In his final year project, he explored the immersive environment of the web, specifically focusing on Social VR. Let's take a closer look at his project and the prototype he developed.
 
