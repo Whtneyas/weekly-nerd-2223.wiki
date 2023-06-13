@@ -1,7 +1,7 @@
  ### Weekly nerd 
 
-* [Deanna Bosschert || Working as a frontend developer ✍️](https://github.com/Whtneyas/weekly-nerd-2223/wiki/Deanna-Boschert)
-* [Aaron Gustafson || Adapting to reality](https://github.com/Whtneyas/weekly-nerd-2223/wiki/Killian-Valhof)
+* [Deanna Bosschert || Working as a frontend developer👌](https://github.com/Whtneyas/weekly-nerd-2223/wiki/Deanna-Boschert)
+* [Aaron Gustafson || Adapting to reality 👌](https://github.com/Whtneyas/weekly-nerd-2223/wiki/Killian-Valhof)
 * [Chazz  Mannering || Stage at Clever Frank ](https://github.com/Whtneyas/weekly-nerd-2223/wiki/chazz-mannering)
 * [Cyd Stumpel || Gids voor toegankelijke website ](https://github.com/Whtneyas/weekly-nerd-2223/wiki/Cyd-stumpel)
 * [Susan Lau || Campspace.com](https://github.com/Whtneyas/weekly-nerd-2223/wiki/Susan-Lau)
