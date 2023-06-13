@@ -1,16 +1,16 @@
-# GUEST SPEAKER: DEANNA BOSCHERT 🗣️ 
-### About speakernna 
-Deanna is a software engineer at Software Bastards. She is currently working at the postcode lottery. 
+# GUEST SPEAKER: DEANNA BOSCHERT 🗣️
 
+### About the speaker
+Deanna is a software engineer at Software Bastards. She is currently working at the postcode lottery.
 
+### Practical approach
 
-### Praktischer te werk gaan 
+* Priority often lies in delivering the product.
+* Many ad hoc tasks.
+* Technical debt accumulates quickly.
+* The focus of education is often more on theoretical knowledge.
+* Mainly working on existing projects.
 
-* Prioriteit ligt vaak bij het leveren van product 
-* Veel ad hoc dingen 
-* Tech debt bouwt zich al snel op
-* De opleiding is vaak meer bij de qua kennis 
-* Vooral werken in bestaande projecten 
 
 
 ## Soft skills you need to acquire.
