@@ -6,7 +6,7 @@
 * [Cyd Stumpel || Gids voor toegankelijke website ](https://github.com/Whtneyas/weekly-nerd-2223/wiki/Cyd-stumpel)
 * [Susan Lau || Campspace.com](https://github.com/Whtneyas/weekly-nerd-2223/wiki/Susan-Lau)
 * [Niels Leenheer || Modern api ✍️](https://github.com/Whtneyas/weekly-nerd-2223/wiki/Niels-leenheer)
-* [Hidde de Vries || Modal Mischief en Dialog dilemma](https://github.com/Whtneyas/weekly-nerd-2223/wiki/Hidde-de-Vries)
+* [Hidde de Vries || Modal Mischief en Dialog dilemma ✅ ](https://github.com/Whtneyas/weekly-nerd-2223/wiki/Hidde-de-Vries)
 * [Brian Bawuah](https://github.com/Whtneyas/weekly-nerd-2223/wiki/Brian-Bawuah)
 * [Triple](https://github.com/Whtneyas/weekly-nerd-2223/wiki/Triple)
 * [Pre-Css-Day ❌](https://github.com/Whtneyas/weekly-nerd-2223/wiki/Pre-Css-day)
