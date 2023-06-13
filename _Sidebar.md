@@ -1,12 +1,12 @@
  ### Weekly nerd 
 
-* [Deanna Bosschert](https://github.com/Whtneyas/weekly-nerd-2223/wiki/Deanna-Boschert)
+* [Deanna Bosschert | Working as a frontend developer](https://github.com/Whtneyas/weekly-nerd-2223/wiki/Deanna-Boschert)
 * [Aaron Gustafson](https://github.com/Whtneyas/weekly-nerd-2223/wiki/Killian-Valhof)
-* [Chazz  Mannering](https://github.com/Whtneyas/weekly-nerd-2223/wiki/chazz-mannering)
-* [Cyd Stumpel](https://github.com/Whtneyas/weekly-nerd-2223/wiki/Cyd-stumpel)
+* [Chazz  Mannering- Stage at Clever Frank ](https://github.com/Whtneyas/weekly-nerd-2223/wiki/chazz-mannering)
+* [Cyd Stumpel - ](https://github.com/Whtneyas/weekly-nerd-2223/wiki/Cyd-stumpel)
 * [Susan Lau](https://github.com/Whtneyas/weekly-nerd-2223/wiki/Susan-Lau)
-* [Niels Leenheer](https://github.com/Whtneyas/weekly-nerd-2223/wiki/Niels-leenheer)
-* [Hidde de Vries](https://github.com/Whtneyas/weekly-nerd-2223/wiki/Hidde-de-Vries)
+* [Niels Leenheer- Modern api](https://github.com/Whtneyas/weekly-nerd-2223/wiki/Niels-leenheer)
+* [Hidde de Vries | Modal Mischief en Dialog dilemma ](https://github.com/Whtneyas/weekly-nerd-2223/wiki/Hidde-de-Vries)
 * [Brian Bawuah](https://github.com/Whtneyas/weekly-nerd-2223/wiki/Brian-Bawuah)
 * [Triple](https://github.com/Whtneyas/weekly-nerd-2223/wiki/Triple)
-* [Pre-Css-Day](https://github.com/Whtneyas/weekly-nerd-2223/wiki/Pre-Css-day)
+* [Pre-Css-Day ❌](https://github.com/Whtneyas/weekly-nerd-2223/wiki/Pre-Css-day)
