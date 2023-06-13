@@ -1,6 +1,6 @@
 # Working as a Frontend developer 
 
-## GUEST SPEAKER: DEANNA BOSCHERT 🗣️
+**GUEST SPEAKER: DEANNA BOSCHERT 🗣️**
 
 ### About the speaker
 Deanna is a software engineer at Software Bastards. She is currently working at the postcode lottery.
