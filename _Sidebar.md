@@ -13,6 +13,6 @@
 
 
  ### Weekly nerd Articles 
-* 
+* Modal Mischief and Dialog dilemma
 * 
 * 
