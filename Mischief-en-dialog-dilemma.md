@@ -1,1 +1,2 @@
-nalefl
+# Mischief and Dialog Dilemma 
+  This topic was treated by a guest speaker named Hidde de Vries. I liked this lecture very much because it talked about things i thought i knew and also things that can be useful for the future. This article will talk about dialogs in html , popovers and also will demonstrate a few examples to make this article easy to understand 
