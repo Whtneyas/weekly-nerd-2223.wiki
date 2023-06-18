@@ -13,6 +13,6 @@
 
 
  ### Weekly nerd Articles 
-* Modal Mischief and Dialog dilemma
+* [Modal Mischief and dialog Dilemma](https://github.com/Whtneyas/weekly-nerd-2223/wiki/Mischief-en-dialog-dilemma)
 * 
 * 
