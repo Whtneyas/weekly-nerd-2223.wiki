@@ -12,7 +12,7 @@
 * [Pre-Css-Day ✅ ](https://github.com/Whtneyas/weekly-nerd-2223/wiki/Pre-Css-day)
 
 ### Nxt Museum 
-*
+*[Foreign nature by Julius Horsthuis](https://github.com/Whtneyas/weekly-nerd-2223/wiki/Foreign-nature-by-Julius-Horsthuis)
 
 
  ### Articles 
