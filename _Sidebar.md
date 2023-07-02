@@ -18,4 +18,4 @@
  ### Articles 
 * [Modal Mischief and dialog Dilemma](https://github.com/Whtneyas/weekly-nerd-2223/wiki/Mischief-en-dialog-dilemma)
 * [Modern Css Selectors ](https://github.com/Whtneyas/weekly-nerd-2223/wiki/Modern-css-selectors)
-* 
+* [Working as a frontend developer](https://github.com/Whtneyas/weekly-nerd-2223/wiki/working-as-a-frontend-developer)
