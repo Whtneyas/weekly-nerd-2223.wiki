@@ -11,8 +11,11 @@
 * [Triple ✅ ](https://github.com/Whtneyas/weekly-nerd-2223/wiki/Triple)
 * [Pre-Css-Day ✅ ](https://github.com/Whtneyas/weekly-nerd-2223/wiki/Pre-Css-day)
 
+### Nxt Museum 
+*
 
- ### Weekly nerd Articles 
+
+ ### Articles 
 * [Modal Mischief and dialog Dilemma](https://github.com/Whtneyas/weekly-nerd-2223/wiki/Mischief-en-dialog-dilemma)
 * [Modern Css Selectors ](https://github.com/Whtneyas/weekly-nerd-2223/wiki/Modern-css-selectors)
 * 
